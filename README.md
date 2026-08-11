@@ -243,7 +243,21 @@ only an advance, and `tests/data/bad/` holds one file per rejection the verifier
 | `glif_verify.py` | GLIF parsing, nesting, winding and structure checks |
 | `ufo_assemble.py` | loose `.glif` + `fontinfo.plist` → UFO 3 package |
 
+## Built on
+
+The hard parts are not this tool's. It orchestrates, and re-derives the checks independently:
+
+- **[fontmake](https://github.com/googlefonts/fontmake)** (Apache-2.0) compiles the UFO into an
+  OTF and TTF.
+- **[fontTools](https://github.com/fonttools/fonttools)** (MIT) parses the GLIF files, computes
+  the areas and windings, and reads the compiled binaries back.
+
+Both are installed from PyPI when you run the tool; nothing is vendored here.
+
 ## License
 
-MIT — see [LICENSE](LICENSE). The `.notdef` glyph the assembler synthesizes is a plain hollow
-rectangle and carries no claim on the fonts you build.
+MIT — see [LICENSE](LICENSE).
+
+The `.notdef` glyph the assembler synthesizes is a plain hollow rectangle and carries no claim on
+the fonts you build. Neither this tool nor its dependencies place any condition on your output:
+compiling a font with it leaves the font entirely yours.
