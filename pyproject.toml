@@ -1,0 +1,41 @@
+[project]
+name = "curbits-fonts"
+version = "0.1.0"
+description = "Verify a folder of exported .glif glyphs and compile it into an installable font"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Karl Larsaeus" }]
+requires-python = ">=3.11"
+keywords = ["font", "glif", "ufo", "fontmake", "opentype", "curbits"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Topic :: Text Processing :: Fonts",
+]
+dependencies = [
+    "fontmake>=3.12.1",
+]
+
+[project.urls]
+Homepage = "https://github.com/karlll/curbits-fonts"
+Issues = "https://github.com/karlll/curbits-fonts/issues"
+
+[project.scripts]
+curbits-fonts = "curbits_fonts.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/curbits_fonts"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "fontmake: end-to-end compilation; slow, and the only real proof a .glif is valid",
+]

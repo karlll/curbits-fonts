@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Starting on a `move` point makes the contour open: an outline with no
+     interior, which cannot form a glyph. -->
+<glyph name="openpath" format="2">
+  <advance width="512"/>
+  <outline>
+    <contour>
+      <point x="64" y="0" type="move"/>
+      <point x="448" y="0" type="line"/>
+      <point x="448" y="384" type="line"/>
+    </contour>
+  </outline>
+</glyph>

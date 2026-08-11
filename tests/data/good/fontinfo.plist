@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>ascender</key>
+	<integer>384</integer>
+	<key>capHeight</key>
+	<integer>384</integer>
+	<key>copyright</key>
+	<string>© 2026 Test</string>
+	<key>descender</key>
+	<integer>-128</integer>
+	<key>familyName</key>
+	<string>CurbitsFontsTest</string>
+	<key>openTypeOS2Type</key>
+	<array/>
+	<key>openTypeOS2VendorID</key>
+	<string>TEST</string>
+	<key>styleName</key>
+	<string>Regular</string>
+	<key>unitsPerEm</key>
+	<integer>512</integer>
+	<key>versionMajor</key>
+	<integer>1</integer>
+	<key>versionMinor</key>
+	<integer>2</integer>
+	<key>xHeight</key>
+	<integer>256</integer>
+</dict>
+</plist>
