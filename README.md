@@ -8,11 +8,11 @@ folder of .glif + fontinfo.plist  ──►  .ufo  ──►  .otf / .ttf
                 (assemble)              (fontmake)
 ```
 
-It exists for [Curbits](https://github.com/karlll/curbits), which exports one canvas as one
-glyph: a `.glif` file per glyph plus a shared `fontinfo.plist`, accumulated in a folder. That
-folder is deliberately *not* a UFO — assembling the package and compiling the binary are
-external steps, which is what lives here. Nothing in the tool is Curbits-specific, though, so
-any exporter that writes loose GLIF files can use it.
+It exists for Curbits, a macOS drawing app that exports one canvas as one glyph: a `.glif`
+file per glyph plus a shared `fontinfo.plist`, accumulated in a folder. That folder is
+deliberately *not* a UFO — assembling the package and compiling the binary are external steps,
+which is what lives here. Nothing in the tool is Curbits-specific, though, so any exporter that
+writes loose GLIF files can use it.
 
 ## Use it
 

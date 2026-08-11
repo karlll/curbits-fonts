@@ -126,8 +126,9 @@ class GlyphInfo:
 
 
 def _point_in_polygon(point, polygon) -> bool:
-    """Ray-cast test. Points exactly on the edge are undefined, which is the
-    known pinch/tangency limitation the Swift side documents too."""
+    """Ray-cast test. Points exactly on the edge are undefined — the known
+    pinch/tangency limitation: a contour that touches its parent at a single
+    point may be nested either way."""
     x, y = point
     inside = False
     n = len(polygon)
